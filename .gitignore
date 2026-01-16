@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+
+# Spark / local artifacts
+spark-warehouse/
+.metastore_db/
+
+# OS files
+.DS_Store

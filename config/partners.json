@@ -1,0 +1,36 @@
+{
+  "acme_health": {
+    "partner_code": "ACME",
+    "date_format":"MM/dd/yyyy",
+    "file": {
+      "path": "data/acme.txt",
+      "delimiter": "|",
+      "header": true
+    },
+    "column_mapping": {
+      "MBI": "external_id",
+      "FNAME": "first_name",
+      "LNAME": "last_name",
+      "DOB": "dob",
+      "EMAIL": "email",
+      "PHONE": "phone"
+    }
+  },
+  "better_care": {
+    "partner_code": "BETTER",
+    "date_format":"yyyy-MM-dd",
+    "file": {
+      "path": "data/bettercare.csv",
+      "delimiter": ",",
+      "header": true
+    },
+    "column_mapping": {
+      "subscriber_id": "external_id",
+      "first_name": "first_name",
+      "last_name": "last_name",
+      "date_of_birth": "dob",
+      "email": "email",
+      "phone": "phone"
+    }
+  }
+}
